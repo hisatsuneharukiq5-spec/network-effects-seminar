@@ -1,2 +1,5 @@
-# network-effects-seminar
+# 生成AIは一人勝ちになるか――ネットワーク効果から考える
+
 東北大学経済学部・泉田ゼミ（産業組織論）発表資料（全35枚）。ネットワーク効果の理論から生成AI市場の競争を考察した。
+
+発表資料: [seminar-slides.pdf](seminar-slides.pdf)
